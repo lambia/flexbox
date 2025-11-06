@@ -20,6 +20,11 @@ header {
     width: 60%;
 }
 
+.scrolled {
+    max-height: 25rem;
+    overflow: auto;
+}
+
 .bg-blue-1 { background: lightcyan; }
 .bg-blue-2 { background: lightskyblue; }
 .bg-blue-3 { background: slateblue; }
